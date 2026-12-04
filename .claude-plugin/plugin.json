@@ -1,0 +1,8 @@
+{
+  "name": "cstack",
+  "version": "0.1.0",
+  "description": "에이전트 작업 흐름 스킬 모음: PR 작성(agent-pr), PR 실사용 QA(pr-qa), 주석 금지 규칙(no-comment)",
+  "author": {
+    "name": "Project-S-Reboot"
+  }
+}

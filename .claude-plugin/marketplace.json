@@ -1,0 +1,14 @@
+{
+  "name": "cstack",
+  "description": "cstack 플러그인 마켓플레이스",
+  "owner": {
+    "name": "Project-S-Reboot"
+  },
+  "plugins": [
+    {
+      "name": "cstack",
+      "source": "./",
+      "description": "에이전트 작업 흐름 스킬 모음: agent-pr, pr-qa, no-comment"
+    }
+  ]
+}
